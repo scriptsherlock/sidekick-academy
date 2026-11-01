@@ -1,0 +1,31 @@
+{
+  "observedAt": "2026-11-01T04:43:26.686Z",
+  "browser": "149.0.7827.55",
+  "viewport": {
+    "width": 1440,
+    "height": 1080
+  },
+  "hardware": {
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "logicalProcessors": 16,
+    "totalMemoryGiB": 15.69,
+    "os": "Windows_NT",
+    "release": "10.0.26300",
+    "architecture": "x64"
+  },
+  "gpu": {
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (Intel)"
+  },
+  "callbackSample": "Measured preview: 119.70074812967536 FPS · 92 draw calls · 18,056 triangles. This device only.",
+  "frameSample": {
+    "count": 180,
+    "totalMs": 1508.1,
+    "meanMs": 8.38,
+    "medianMs": 8.3,
+    "p95Ms": 8.5,
+    "over25Ms": 0,
+    "over50Ms": 0
+  },
+  "method": "180 consecutive requestAnimationFrame intervals starting during an autonomous 3D run. Callback sample is the most recent three-second World renderer summary read after the run. Headless desktop Chromium; not a school-device or physical-touch measurement."
+}

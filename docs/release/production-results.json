@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "errors": [],
+  "resourceCount": 23,
+  "workerLoaded": true,
+  "subpathAssets": true,
+  "debugHidden": true,
+  "realTraining": true,
+  "replay": true,
+  "reload": true
+}

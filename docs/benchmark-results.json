@@ -1,0 +1,418 @@
+{
+  "runtime": "v24.15.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "timestamp": "2026-10-31T20:26:27.609Z",
+  "note": "Development benchmark, not a classroom or hardware performance study. Fresh geometry is separate from both example packs; reference-action accuracy and simulator safe-crossing rate are separate.",
+  "calibrationNote": "The 240 epoch / 0.08 learning-rate default reaches low training loss with all development cases correct across the calibration seeds. Calibration uses only practice scenes. finalOnly reports untouched final-stage geometry without retuning.",
+  "calibration": [
+    {
+      "epochs": 80,
+      "learningRate": 0.04,
+      "seed": 1,
+      "finalLoss": 0.06295374373630987,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 80,
+      "learningRate": 0.04,
+      "seed": 7,
+      "finalLoss": 0.03562591952621993,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 80,
+      "learningRate": 0.04,
+      "seed": 31,
+      "finalLoss": 0.06602193972922293,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 80,
+      "learningRate": 0.08,
+      "seed": 1,
+      "finalLoss": 0.019712031393125117,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 80,
+      "learningRate": 0.08,
+      "seed": 7,
+      "finalLoss": 0.012059469703496752,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 80,
+      "learningRate": 0.08,
+      "seed": 31,
+      "finalLoss": 0.020751223775170125,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 240,
+      "learningRate": 0.04,
+      "seed": 1,
+      "finalLoss": 0.009473086169758432,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 240,
+      "learningRate": 0.04,
+      "seed": 7,
+      "finalLoss": 0.0066338236338261665,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 240,
+      "learningRate": 0.04,
+      "seed": 31,
+      "finalLoss": 0.0097959106454514,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 240,
+      "learningRate": 0.08,
+      "seed": 1,
+      "finalLoss": 0.003441579987004371,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 240,
+      "learningRate": 0.08,
+      "seed": 7,
+      "finalLoss": 0.0025559782175085754,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    },
+    {
+      "epochs": 240,
+      "learningRate": 0.08,
+      "seed": 31,
+      "finalLoss": 0.003507928499877347,
+      "developmentCorrect": 9,
+      "developmentTotal": 9
+    }
+  ],
+  "results": [
+    {
+      "pack": "four-visible-examples",
+      "seed": 1,
+      "examples": 4,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 4.91,
+      "initialLoss": 0.9381544570723928,
+      "finalLoss": 0.01928712226864747,
+      "training": "4/4",
+      "referenceAccuracy": "4/13",
+      "safeCrossings": "4/13",
+      "finalOnly": {
+        "referenceAccuracy": "1/4",
+        "safeCrossings": "1/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 2,
+          "total": 7
+        },
+        "duck": {
+          "correct": 1,
+          "total": 4
+        },
+        "continue": {
+          "correct": 1,
+          "total": 2
+        }
+      }
+    },
+    {
+      "pack": "four-visible-examples",
+      "seed": 7,
+      "examples": 4,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 4.93,
+      "initialLoss": 1.835055218085417,
+      "finalLoss": 0.016728336883111164,
+      "training": "4/4",
+      "referenceAccuracy": "6/13",
+      "safeCrossings": "6/13",
+      "finalOnly": {
+        "referenceAccuracy": "2/4",
+        "safeCrossings": "2/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 4,
+          "total": 7
+        },
+        "duck": {
+          "correct": 1,
+          "total": 4
+        },
+        "continue": {
+          "correct": 1,
+          "total": 2
+        }
+      }
+    },
+    {
+      "pack": "four-visible-examples",
+      "seed": 19,
+      "examples": 4,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 5.54,
+      "initialLoss": 1.510233276921421,
+      "finalLoss": 0.020329121122091485,
+      "training": "4/4",
+      "referenceAccuracy": "8/13",
+      "safeCrossings": "8/13",
+      "finalOnly": {
+        "referenceAccuracy": "2/4",
+        "safeCrossings": "2/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 3,
+          "total": 7
+        },
+        "duck": {
+          "correct": 4,
+          "total": 4
+        },
+        "continue": {
+          "correct": 1,
+          "total": 2
+        }
+      }
+    },
+    {
+      "pack": "four-visible-examples",
+      "seed": 31,
+      "examples": 4,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 2.71,
+      "initialLoss": 1.4419228017883048,
+      "finalLoss": 0.024096862799872505,
+      "training": "4/4",
+      "referenceAccuracy": "2/13",
+      "safeCrossings": "2/13",
+      "finalOnly": {
+        "referenceAccuracy": "1/4",
+        "safeCrossings": "1/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 1,
+          "total": 7
+        },
+        "duck": {
+          "correct": 0,
+          "total": 4
+        },
+        "continue": {
+          "correct": 1,
+          "total": 2
+        }
+      }
+    },
+    {
+      "pack": "four-visible-examples",
+      "seed": 97,
+      "examples": 4,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 2.73,
+      "initialLoss": 1.23672881734511,
+      "finalLoss": 0.01786797154017221,
+      "training": "4/4",
+      "referenceAccuracy": "3/13",
+      "safeCrossings": "3/13",
+      "finalOnly": {
+        "referenceAccuracy": "1/4",
+        "safeCrossings": "1/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 2,
+          "total": 7
+        },
+        "duck": {
+          "correct": 0,
+          "total": 4
+        },
+        "continue": {
+          "correct": 1,
+          "total": 2
+        }
+      }
+    },
+    {
+      "pack": "thirty-balanced-examples",
+      "seed": 1,
+      "examples": 30,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 18.06,
+      "initialLoss": 1.019331900169454,
+      "finalLoss": 0.003441579987004371,
+      "training": "30/30",
+      "referenceAccuracy": "13/13",
+      "safeCrossings": "13/13",
+      "finalOnly": {
+        "referenceAccuracy": "4/4",
+        "safeCrossings": "4/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 7,
+          "total": 7
+        },
+        "duck": {
+          "correct": 4,
+          "total": 4
+        },
+        "continue": {
+          "correct": 2,
+          "total": 2
+        }
+      }
+    },
+    {
+      "pack": "thirty-balanced-examples",
+      "seed": 7,
+      "examples": 30,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 22.9,
+      "initialLoss": 1.9298066655144255,
+      "finalLoss": 0.0025559782175085754,
+      "training": "30/30",
+      "referenceAccuracy": "13/13",
+      "safeCrossings": "13/13",
+      "finalOnly": {
+        "referenceAccuracy": "4/4",
+        "safeCrossings": "4/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 7,
+          "total": 7
+        },
+        "duck": {
+          "correct": 4,
+          "total": 4
+        },
+        "continue": {
+          "correct": 2,
+          "total": 2
+        }
+      }
+    },
+    {
+      "pack": "thirty-balanced-examples",
+      "seed": 19,
+      "examples": 30,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 19.64,
+      "initialLoss": 1.3021723476572307,
+      "finalLoss": 0.0033380001974354584,
+      "training": "30/30",
+      "referenceAccuracy": "13/13",
+      "safeCrossings": "13/13",
+      "finalOnly": {
+        "referenceAccuracy": "4/4",
+        "safeCrossings": "4/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 7,
+          "total": 7
+        },
+        "duck": {
+          "correct": 4,
+          "total": 4
+        },
+        "continue": {
+          "correct": 2,
+          "total": 2
+        }
+      }
+    },
+    {
+      "pack": "thirty-balanced-examples",
+      "seed": 31,
+      "examples": 30,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 21.21,
+      "initialLoss": 1.5996871713092626,
+      "finalLoss": 0.003507928499877347,
+      "training": "30/30",
+      "referenceAccuracy": "13/13",
+      "safeCrossings": "13/13",
+      "finalOnly": {
+        "referenceAccuracy": "4/4",
+        "safeCrossings": "4/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 7,
+          "total": 7
+        },
+        "duck": {
+          "correct": 4,
+          "total": 4
+        },
+        "continue": {
+          "correct": 2,
+          "total": 2
+        }
+      }
+    },
+    {
+      "pack": "thirty-balanced-examples",
+      "seed": 97,
+      "examples": 30,
+      "epochs": 240,
+      "learningRate": 0.08,
+      "elapsedMs": 27.73,
+      "initialLoss": 1.2976190390416449,
+      "finalLoss": 0.0029550170352126326,
+      "training": "30/30",
+      "referenceAccuracy": "13/13",
+      "safeCrossings": "13/13",
+      "finalOnly": {
+        "referenceAccuracy": "4/4",
+        "safeCrossings": "4/4"
+      },
+      "perAction": {
+        "jump": {
+          "correct": 7,
+          "total": 7
+        },
+        "duck": {
+          "correct": 4,
+          "total": 4
+        },
+        "continue": {
+          "correct": 2,
+          "total": 2
+        }
+      }
+    }
+  ]
+}

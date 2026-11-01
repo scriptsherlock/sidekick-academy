@@ -1,0 +1,62 @@
+{
+  "steps": [
+    {
+      "name": "First example",
+      "seconds": 3.8
+    },
+    {
+      "name": "Balanced actions",
+      "seconds": 12
+    },
+    {
+      "name": "First actual training",
+      "seconds": 12.7
+    },
+    {
+      "result": "4 / 4 safe crossings\nReference actions: 4 / 4 · Snapshot pip-7-v1\nInvestigate the run"
+    },
+    {
+      "name": "Training-path run",
+      "seconds": 21.4
+    },
+    {
+      "result": "3 / 3 safe crossings\nReference actions: 3 / 3 · Snapshot pip-7-v1\nInvestigate the run"
+    },
+    {
+      "name": "Unfamiliar run before correction",
+      "seconds": 28
+    },
+    {
+      "result": "3 / 3 safe crossings\nReference actions: 3 / 3 · Snapshot pip-7-v2\nInvestigate the run"
+    },
+    {
+      "name": "Unfamiliar run after teaching",
+      "seconds": 42.8
+    },
+    {
+      "result": "2 / 3 safe crossings\nReference actions: 2 / 3 · Snapshot pip-7-v2\nInvestigate the run"
+    },
+    {
+      "result": "3 / 3 safe crossings\nReference actions: 3 / 3 · Snapshot pip-7-v3\nInvestigate the run"
+    },
+    {
+      "name": "Workshop corrected and rerun",
+      "seconds": 64.6
+    },
+    {
+      "result": "3 / 3 safe crossings\nReference actions: 3 / 3 · Snapshot pip-7-v4\nInvestigate the run"
+    },
+    {
+      "name": "Meadow run",
+      "seconds": 79.7
+    },
+    {
+      "result": "4 / 4 safe crossings\nReference actions: 4 / 4 · Snapshot pip-7-v4\nInvestigate the run"
+    },
+    {
+      "name": "First unseen final attempt",
+      "seconds": 88.4
+    }
+  ],
+  "errors": []
+}

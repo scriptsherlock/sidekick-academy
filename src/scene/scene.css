@@ -1,0 +1,5 @@
+.world-root,.simple-world{width:100%;height:100%;min-height:340px;position:relative;overflow:hidden;isolation:isolate;background:#d0e1cf}
+.world-root canvas{display:block;touch-action:pan-y;outline:none}
+.simple-world svg{display:block;width:100%;height:100%;min-height:340px;object-fit:cover}
+.simple-world-label{position:absolute;bottom:14px;left:20px;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:.04em;color:#425d4c;background:#f6f3dbd9;border:1px solid #fff6;border-radius:20px;padding:6px 10px}
+@media(max-width:600px){.world-root,.simple-world,.simple-world svg{min-height:300px}.simple-world svg{min-width:570px;transform:translateX(calc((100vw - 570px)/2))}}
