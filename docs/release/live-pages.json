@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "errors": [],
+  "resourceCount": 23,
+  "workerLoaded": true,
+  "subpathAssets": true,
+  "debugHidden": true,
+  "realTraining": true,
+  "replay": true,
+  "reload": true,
+  "date": "2026-11-01",
+  "url": "https://scriptsherlock.github.io/sidekick-academy/",
+  "sourceCommit": "e2be40399cd1cbfed75a5d8b185bed062eada3ff",
+  "workflowURL": "https://github.com/scriptsherlock/sidekick-academy/actions/runs/41307706066",
+  "workflowConclusion": "success"
+}

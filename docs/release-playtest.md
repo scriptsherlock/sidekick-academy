@@ -25,4 +25,6 @@ The existing browser harness was extended rather than adding production test hoo
 
 Target: https://scriptsherlock.github.io/sidekick-academy/
 
+Publication succeeded: [GitHub Actions run](https://github.com/scriptsherlock/sidekick-academy/actions/runs/41307706066). An isolated Chromium session on the live Pages URL passed real worker training, frozen run, replay and save/reload, with no failed assets or runtime errors. [Live verification record](release/live-pages.json).
+
 Real pupils, school devices, physical touch hardware and a full screen-reader walkthrough remain untested. This release pass does not establish classroom timing or learning gains. See [the earlier validation report](validation-report.md) for the mathematical benchmark and prior measured rendering evidence.
