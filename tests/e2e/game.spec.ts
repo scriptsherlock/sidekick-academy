@@ -30,7 +30,6 @@ test('examples do not change the network; explicit training, frozen run and rewi
   await page.getByRole('button', { name: 'Next mission', exact: true }).click();
   await page.getByRole('button', { name: 'Train Pip', exact: true }).click();
   await expect(page.getByRole('dialog', { name: 'Pip’s notebook' })).toBeVisible();
-  await page.getByRole('button', { name: 'Train now', exact: true }).click();
   await expect(page.getByTestId('model-version')).not.toHaveText(initialVersion);
   const trainedVersion = await page.getByTestId('model-version').innerText();
   await page.keyboard.press('Escape');
@@ -40,7 +39,7 @@ test('examples do not change the network; explicit training, frozen run and rewi
   await expect(page.getByTestId('model-version')).toHaveText(trainedVersion);
   await page.getByRole('button', { name: /^Rewind/ }).first().click();
   await expect(page.getByRole('dialog', { name: 'Pip’s notebook' })).toBeVisible();
-  await expect(page.getByRole('dialog')).toContainText(/model|snapshot/i);
+  await expect(page.getByRole('dialog')).toContainText('Replaying changes no connections.');
   await page.keyboard.press('Escape');
 
   await page.reload();
@@ -113,7 +112,7 @@ test('validated import handles one and 1,000 examples, rejects broken saves, and
   await page.getByRole('button', { name: 'Yes, start fresh', exact: true }).click();
   await page.keyboard.press('Escape');
   await expect(page.getByTestId('examples-count')).toContainText('0');
-  await expect(page.getByTestId('model-version')).toContainText('untrained');
+  await expect(page.getByTestId('model-version')).toContainText('practised yet');
 });
 
 
@@ -122,10 +121,10 @@ test('validated import handles one and 1,000 examples, rejects broken saves, and
  test('notebook tab keyboard navigation and settings retain accessible text', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: /^Pip’s notebook/ }).click();
-  const network = page.getByRole('tab', { name: 'Network', exact: true });
+  const network = page.getByRole('tab', { name: 'Pip’s brain', exact: true });
   await network.click();
   await page.keyboard.press('ArrowRight');
-  await expect(page.getByRole('tab', { name: 'Training update', exact: true })).toHaveAttribute('aria-selected', 'true');
+  await expect(page.getByRole('tab', { name: 'What changed', exact: true })).toHaveAttribute('aria-selected', 'true');
   await page.getByRole('tab', { name: 'Examples', exact: true }).click();
   const notebookAxe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
   expect(notebookAxe.violations.filter(issue => issue.impact === 'serious' || issue.impact === 'critical').map(issue => ({ id: issue.id, targets: issue.nodes.map(node => node.target) }))).toEqual([]);

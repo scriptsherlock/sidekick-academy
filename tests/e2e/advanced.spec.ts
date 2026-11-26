@@ -18,8 +18,7 @@ async function demonstrate(page: Page, action: 'Jump' | 'Duck' | 'Continue') {
 }
 async function train(page: Page) {
   const before = await page.getByTestId('model-version').innerText();
-  await page.getByRole('button', { name: 'Train Pip', exact: true }).click();
-  await page.getByRole('button', { name: 'Train now', exact: true }).click();
+  await page.getByRole('button', { name: 'Train Pip', exact: true }).click(); // One press: Pip practises straight away.
   await expect(page.getByTestId('model-version')).not.toHaveText(before);
   await page.keyboard.press('Escape');
 }
@@ -41,7 +40,7 @@ test('seven chapters complete with visible balanced imported examples and actual
   save.examples = benchmarkTrainingExamples(); // Explicit visible import, not hidden/pretrained weights.
   save.datasetVersion = 1;
   await importSave(page, save);
-  await expect(page.getByTestId('model-version')).toContainText('untrained');
+  await expect(page.getByTestId('model-version')).toContainText('practised yet');
   await demonstrate(page, 'Jump');
   await advance(page, 'Show Pip the way.');
   await advance(page, 'A little practice. A big spark.');
@@ -61,7 +60,7 @@ test('seven chapters complete with visible balanced imported examples and actual
   await page.keyboard.press('Escape');
   await advance(page, 'Follow the right clues.');
   await page.getByRole('button', { name: 'Change beacon', exact: true }).click();
-  await expect(page.getByRole('tab', { name: 'Network', exact: true })).toHaveAttribute('aria-selected', 'true');
+  await expect(page.getByRole('tab', { name: 'Pip’s brain', exact: true })).toHaveAttribute('aria-selected', 'true');
   await page.keyboard.press('Escape');
   await run(page);
   await advance(page, 'Let your teaching shine.');
@@ -99,10 +98,10 @@ test('an actual untrained-model mistake can be inspected, corrected and explicit
   await page.getByRole('button', { name: 'Improve this example', exact: false }).click();
   const action = referenceAction(mistake!);
   await demonstrate(page, (action[0].toUpperCase() + action.slice(1)) as 'Jump' | 'Duck' | 'Continue');
-  await expect(page.getByTestId('model-version')).toContainText('untrained');
+  await expect(page.getByTestId('model-version')).toContainText('practised yet');
   await expect(page.getByTestId('examples-count')).toContainText('1');
   await train(page);
-  await expect(page.getByTestId('model-version')).toContainText('model v1');
+  await expect(page.getByTestId('model-version')).toContainText('practised 1 time');
 });
 
 test('simpler-view pause preserves physical position and focused buttons keep keyboard shortcuts', async ({ page }) => {
@@ -136,9 +135,9 @@ test('cancelled worker training does not replace model and reset stays untrained
   await importSave(page, save);
   const before = await page.getByTestId('model-version').innerText();
   await page.getByRole('button', { name: /^Pip’s notebook/ }).click();
-  await page.getByRole('button', { name: 'Train now', exact: true }).click();
+  await page.getByRole('button', { name: 'Start training', exact: true }).click();
   await page.getByRole('button', { name: 'Cancel training', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'Train now', exact: true })).toBeEnabled();
+  await expect(page.getByRole('button', { name: 'Start training', exact: true })).toBeEnabled();
   await page.keyboard.press('Escape');
   await page.waitForTimeout(1200); // A cancelled worker result must not arrive later and apply.
   await expect(page.getByTestId('model-version')).toHaveText(before);
@@ -146,7 +145,7 @@ test('cancelled worker training does not replace model and reset stays untrained
   await page.getByRole('button', { name: 'Start a fresh adventure', exact: true }).click();
   await page.getByRole('button', { name: 'Yes, start fresh', exact: true }).click();
   await page.keyboard.press('Escape');
-  await expect(page.getByTestId('model-version')).toContainText('untrained');
+  await expect(page.getByTestId('model-version')).toContainText('practised yet');
   await expect(page.getByTestId('examples-count')).toContainText('0');
 });
 
@@ -168,7 +167,7 @@ test('reloading a partial autonomous course does not count it as a completed mis
   await page.getByRole('button', { name: 'Settings', exact: true }).click(); // Pauses after one recorded crossing.
   await expect(page.locator('.saved-status')).toContainText('Saved on this device');
   await page.reload();
-  await expect(page.getByTestId('model-version')).toContainText('model v1');
+  await expect(page.getByTestId('model-version')).toContainText('practised 1 time');
   await expect(page.getByRole('button', { name: 'Next mission', exact: true })).toBeDisabled();
   await run(page);
   await expect(page.getByTestId('run-summary')).toContainText('4 / 4 safe crossings');

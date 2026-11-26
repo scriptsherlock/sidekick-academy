@@ -11,7 +11,7 @@ test('capture desktop, mobile and notebook plus actual render measurements', asy
   await page.keyboard.press('Escape');
   await page.screenshot({ path: 'docs/preview-desktop.png', fullPage: true });
   await page.getByRole('button', { name: /^Pip’s notebook/ }).click();
-  await page.getByRole('tab', { name: 'Network', exact: true }).click();
+  await page.getByRole('tab', { name: 'Pip’s brain', exact: true }).click();
   await page.screenshot({ path: 'docs/preview-notebook.png', fullPage: true });
   await page.keyboard.press('Escape');
   await page.setViewportSize({ width: 390, height: 844 });

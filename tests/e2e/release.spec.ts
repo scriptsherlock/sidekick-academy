@@ -14,7 +14,6 @@ test('a fresh player can teach through seven chapters without importing examples
   async function train() {
     const before = await page.getByTestId('model-version').innerText();
     await click('Train Pip');
-    await click('Train now');
     await expect(page.getByTestId('model-version')).not.toHaveText(before);
     await page.keyboard.press('Escape');
   }
@@ -96,7 +95,7 @@ test('the visible starter pack respects notebook capacity and leaves progress ex
   await page.keyboard.press('Escape');
   await page.getByRole('button', { name: /^Pip’s notebook/ }).click();
   await page.getByText('Need a helping hand?', { exact: true }).click();
-  const add = page.getByRole('button', { name: 'Add 4 visible examples', exact: true });
+  const add = page.getByRole('button', { name: 'Add 4 starter examples', exact: true });
   await expect(add).toBeDisabled();
   await expect(page.getByRole('dialog')).toContainText('Remove 4 to make room');
   const remove = page.getByRole('button', { name: /^Remove / });
